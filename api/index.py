@@ -19,7 +19,7 @@ from scanner.storage import save_scan, load_history, list_scans
 
 # Use absolute path for static folder
 _static_dir = str(_project_root / "static")
-app = Flask(__name__)
+app = Flask(__name__, static_folder=_static_dir)
 
 
 @app.route("/")
